@@ -4,7 +4,7 @@ WAPlusXposed is a lightweight Xposed module designed to unlock the <ins>official
 
 ## [Source Code & Support](https://github.com/RevealedSoulEven/WAPlusXposed)
 
-> **🌟 What's New:** WhatsApp Business is now supported!
+> 🌟 WhatsApp Business is also supported!
 
 > If the module is not updated for a while, don't assume it is dead. It may still work as it dynamically hooks to the methods so updating it is rarely required. If it doesn't work, feel free to [open an issue](https://github.com/RevealedSoulEven/WAPlusXposed/issues).
 
